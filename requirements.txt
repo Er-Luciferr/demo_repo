@@ -1,0 +1,30 @@
+# Core data science stack
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+seaborn
+
+# Flask (compatible with Airflow & Connexion)
+Flask==2.2.5
+Werkzeug==2.2.3
+itsdangerous==2.1.2
+Jinja2==3.1.2
+click==8.1.7
+
+# Jupyter / Kernel
+ipykernel
+jupyter-client
+jupyter-core
+traitlets
+
+# Dotenv
+python-dotenv==0.21.0
+
+# Extra (used by seaborn, profiling, etc.)
+packaging==23.2
+pyyaml==6.0.1
+requests==2.31.0
+tqdm==4.66.1
+protobuf==4.23.4
